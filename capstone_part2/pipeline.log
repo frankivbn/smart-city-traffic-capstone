@@ -7,3 +7,21 @@
 2026-12-17 16:39:55,183 | WARNING | __main__ | Imputed 6 rows in month 2: impossible temperature (0K or below) in temp replaced with monthly median of 266.51
 2026-12-17 16:39:55,191 | WARNING | __main__ | Imputed 1 rows in month 7: implausible rainfall (over 9,000mm) in rain_1h replaced with monthly median of 0.00
 2026-12-17 16:39:55,768 | INFO | __main__ | Clean data saved to traffic_clean.csv: 48187 rows and 9 columns
+2026-12-17 17:19:57,123 | INFO | __main__ | Shape before feature engineering: 48187 rows and 9 columns
+2026-12-17 17:19:57,144 | INFO | __main__ | Time features created: hour, day of week, weekend indicator, cyclical encodings
+2026-12-17 17:19:57,192 | INFO | __main__ | Weather features created: 11 one-hot columns and 3 indicators
+2026-12-17 17:19:57,204 | INFO | __main__ | Scaled features created: temp_scaled, clouds_all_scaled
+2026-12-17 17:19:57,217 | INFO | __main__ | Congestion category created from traffic volume quartiles
+2026-12-17 17:19:57,220 | INFO | __main__ | Shape after feature engineering: 48187 rows and 33 columns
+2026-12-17 17:19:58,912 | INFO | __main__ | Features saved to traffic_features.csv
+2026-12-17 17:20:18,488 | INFO | __main__ | Shape before feature engineering: 48187 rows and 9 columns
+2026-12-17 17:20:18,509 | INFO | __main__ | Time features created: hour, day of week, weekend indicator, cyclical encodings
+2026-12-17 17:20:18,562 | DEBUG | __main__ | Rows flagged: raining=7076, snowing=2907, low visibility=17825
+2026-12-17 17:20:18,565 | INFO | __main__ | Weather features created: 11 one-hot columns and 3 indicators
+2026-12-17 17:20:18,569 | DEBUG | __main__ | Scaling temp: min=243.39, max=310.07
+2026-12-17 17:20:18,573 | DEBUG | __main__ | Scaling clouds_all: min=0, max=100
+2026-12-17 17:20:18,575 | INFO | __main__ | Scaled features created: temp_scaled, clouds_all_scaled
+2026-12-17 17:20:18,579 | DEBUG | __main__ | Traffic volume quartile thresholds: Q1=1192.5, Q2=3379.0, Q3=4933.0
+2026-12-17 17:20:18,584 | INFO | __main__ | Congestion category created from traffic volume quartiles
+2026-12-17 17:20:18,585 | INFO | __main__ | Shape after feature engineering: 48187 rows and 33 columns
+2026-12-17 17:20:20,445 | INFO | __main__ | Features saved to traffic_features.csv
