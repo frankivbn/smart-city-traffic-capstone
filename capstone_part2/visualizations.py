@@ -21,7 +21,7 @@ def save_figure(filename):
     path = FIGURES_FOLDER / filename
     plt.savefig(path, dpi=150, bbox_inches="tight")
     plt.close()
-    logger.info(f"Figure saved: {path}")
+    logger.info(f"Figure saved: {path.relative_to(FOLDER).as_posix()}")
 
 
 def plot_weekday_vs_weekend(df):
