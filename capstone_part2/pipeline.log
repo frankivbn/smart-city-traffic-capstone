@@ -25,3 +25,12 @@
 2026-12-17 17:20:18,584 | INFO | __main__ | Congestion category created from traffic volume quartiles
 2026-12-17 17:20:18,585 | INFO | __main__ | Shape after feature engineering: 48187 rows and 33 columns
 2026-12-17 17:20:20,445 | INFO | __main__ | Features saved to traffic_features.csv
+2026-12-18 09:29:56,791 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-18 09:29:56,798 | WARNING | Comm | No such comm: 4e689a72-69cb-4c9f-ac7c-5350767ed776
+2026-12-19 09:29:00,010 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-19 09:29:00,066 | WARNING | Comm | No such comm: 2fe93efb-73ae-41f8-98be-560d5e84c223
+2026-12-19 10:19:09,492 | INFO | __main__ | Features loaded: 48187 rows and 33 columns
+2026-12-19 10:19:10,338 | INFO | __main__ | Figure saved: C:\Users\franki.vambanu\OneDrive - FDM Group\Documents\GitHub\smart-city-traffic-capstone\capstone_part2\figures\weekday_vs_weekend.png
+2026-12-19 10:19:11,601 | INFO | __main__ | Figure saved: C:\Users\franki.vambanu\OneDrive - FDM Group\Documents\GitHub\smart-city-traffic-capstone\capstone_part2\figures\congestion_by_hour.png
+2026-12-19 10:19:12,398 | INFO | __main__ | Figure saved: C:\Users\franki.vambanu\OneDrive - FDM Group\Documents\GitHub\smart-city-traffic-capstone\capstone_part2\figures\traffic_distribution.png
+2026-12-19 10:19:12,399 | INFO | __main__ | All 3 figures created
