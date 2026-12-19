@@ -34,3 +34,12 @@
 2026-12-19 10:19:11,601 | INFO | __main__ | Figure saved: C:\Users\franki.vambanu\OneDrive - FDM Group\Documents\GitHub\smart-city-traffic-capstone\capstone_part2\figures\congestion_by_hour.png
 2026-12-19 10:19:12,398 | INFO | __main__ | Figure saved: C:\Users\franki.vambanu\OneDrive - FDM Group\Documents\GitHub\smart-city-traffic-capstone\capstone_part2\figures\traffic_distribution.png
 2026-12-19 10:19:12,399 | INFO | __main__ | All 3 figures created
+2026-12-19 10:32:51,161 | INFO | __main__ | Command invoked: query with arguments {'date': '2017-06-09', 'time': '16:00'}
+2026-12-19 10:32:51,525 | INFO | __main__ | Data loaded: 48187 rows and 33 columns
+2026-12-19 10:33:39,346 | INFO | __main__ | Command invoked: query with arguments {'date': '2017-13-45', 'time': '16:00'}
+2026-12-19 10:33:39,712 | INFO | __main__ | Data loaded: 48187 rows and 33 columns
+2026-12-19 10:33:39,714 | ERROR | __main__ | Invalid date or time: '2017-13-45 16:00'. Expected format: YYYY-MM-DD HH:MM (for example 2017-06-09 16:00)
+2026-12-19 10:34:09,495 | INFO | __main__ | Command invoked: compare with arguments {}
+2026-12-19 10:34:09,665 | INFO | __main__ | Data loaded: 48187 rows and 33 columns
+2026-12-19 10:34:10,812 | INFO | __main__ | Command invoked: recommend with arguments {'day_type': 'weekday'}
+2026-12-19 10:34:10,961 | INFO | __main__ | Data loaded: 48187 rows and 33 columns
