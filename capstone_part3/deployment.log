@@ -1,0 +1,12 @@
+2026-12-20 15:43:36,300 INFO __main__: Starting traffic prediction service
+2026-12-20 15:43:36,359 INFO uvicorn.error: Started server process [24944]
+2026-12-20 15:43:36,359 INFO uvicorn.error: Waiting for application startup.
+2026-12-20 15:43:41,437 INFO __main__: Loaded traffic-volume-regressor version 2 (alias champion)
+2026-12-20 15:43:41,537 INFO uvicorn.error: Application startup complete.
+2026-12-20 15:43:41,538 INFO uvicorn.error: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-20 15:44:46,057 INFO uvicorn.access: 127.0.0.1:64030 - "GET /docs HTTP/1.1" 200
+2026-12-20 15:44:47,219 INFO uvicorn.access: 127.0.0.1:64030 - "GET /openapi.json HTTP/1.1" 200
+2026-12-20 15:45:16,360 INFO __main__: Prediction request: {'hour': 8, 'day_of_week': 1, 'weather': 'Clear', 'temperature_c': 12.0, 'clouds_percent': 40, 'is_holiday': False}
+2026-12-20 15:45:16,474 INFO __main__: Predicted 5899 vehicles per hour (Severe)
+2026-12-20 15:45:16,477 INFO uvicorn.access: 127.0.0.1:63714 - "POST /predict HTTP/1.1" 200
+2026-12-20 15:47:25,197 INFO uvicorn.access: 127.0.0.1:65428 - "POST /predict HTTP/1.1" 422
