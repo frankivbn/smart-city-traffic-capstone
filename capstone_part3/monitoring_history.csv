@@ -1,0 +1,4 @@
+timestamp,scenario,mae_ratio,max_feature_shift,status
+2026-12-20T22:05:25,normal,1.03,0.03,PASS
+2026-12-20T22:05:53,storm,3.69,1.55,ALERT
+2026-12-20T22:08:25,sensor_fault,1.64,2.98,ALERT

@@ -1,0 +1,32 @@
+2026-12-20 22:05:18,570 INFO __main__: Command: monitoring scenario=normal
+2026-12-20 22:05:25,093 INFO __main__: Loaded champion model from the MLflow registry
+2026-12-20 22:05:25,299 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 22:05:25,425 INFO __main__: Baseline MAE on the full test set: 250.9
+2026-12-20 22:05:25,428 INFO __main__: Built live batch: scenario=normal rows=1000
+2026-12-20 22:05:25,475 INFO __main__: PASS Prediction error (MAE): MAE 258.1 vs baseline 250.9 (ratio 1.03, limit 1.5)
+2026-12-20 22:05:25,476 INFO __main__: PASS Feature drift: temp_scaled: average moved 0.02 standard deviations (limit 0.5)
+2026-12-20 22:05:25,476 INFO __main__: PASS Feature drift: clouds_all_scaled: average moved 0.02 standard deviations (limit 0.5)
+2026-12-20 22:05:25,477 INFO __main__: PASS Feature drift: is_low_visibility: average moved 0.03 standard deviations (limit 0.5)
+2026-12-20 22:05:25,478 INFO __main__: Saved result to monitoring_history.csv
+2026-12-20 22:05:49,236 INFO __main__: Command: monitoring scenario=storm
+2026-12-20 22:05:53,335 INFO __main__: Loaded champion model from the MLflow registry
+2026-12-20 22:05:53,543 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 22:05:53,665 INFO __main__: Baseline MAE on the full test set: 250.9
+2026-12-20 22:05:53,669 INFO __main__: Built live batch: scenario=storm rows=1000
+2026-12-20 22:05:53,713 WARNING __main__: ALERT Prediction error (MAE): MAE 927.1 vs baseline 250.9 (ratio 3.69, limit 1.5)
+2026-12-20 22:05:53,714 WARNING __main__: ALERT Feature drift: temp_scaled: average moved 1.55 standard deviations (limit 0.5)
+2026-12-20 22:05:53,714 WARNING __main__: ALERT Feature drift: clouds_all_scaled: average moved 1.30 standard deviations (limit 0.5)
+2026-12-20 22:05:53,714 WARNING __main__: ALERT Feature drift: is_low_visibility: average moved 1.30 standard deviations (limit 0.5)
+2026-12-20 22:05:53,714 WARNING __main__: Monitoring alert triggered for scenario 'storm'
+2026-12-20 22:05:53,723 INFO __main__: Saved result to monitoring_history.csv
+2026-12-20 22:08:20,940 INFO __main__: Command: monitoring scenario=sensor_fault
+2026-12-20 22:08:25,049 INFO __main__: Loaded champion model from the MLflow registry
+2026-12-20 22:08:25,266 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 22:08:25,395 INFO __main__: Baseline MAE on the full test set: 250.9
+2026-12-20 22:08:25,399 INFO __main__: Built live batch: scenario=sensor_fault rows=1000
+2026-12-20 22:08:25,443 WARNING __main__: ALERT Prediction error (MAE): MAE 411.1 vs baseline 250.9 (ratio 1.64, limit 1.5)
+2026-12-20 22:08:25,443 WARNING __main__: ALERT Feature drift: temp_scaled: average moved 2.98 standard deviations (limit 0.5)
+2026-12-20 22:08:25,444 INFO __main__: PASS Feature drift: clouds_all_scaled: average moved 0.02 standard deviations (limit 0.5)
+2026-12-20 22:08:25,444 INFO __main__: PASS Feature drift: is_low_visibility: average moved 0.03 standard deviations (limit 0.5)
+2026-12-20 22:08:25,445 WARNING __main__: Monitoring alert triggered for scenario 'sensor_fault'
+2026-12-20 22:08:25,452 INFO __main__: Saved result to monitoring_history.csv
