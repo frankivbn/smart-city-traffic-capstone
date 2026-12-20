@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/franki.vambanu/OneDrive - FDM Group/Documents/GitHub/smart-city-traffic-capstone/capstone_part3/mlruns/1/models/m-01887ee2ce1a4a8b8d0e8699f57f8637/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-01887ee2ce1a4a8b8d0e8699f57f8637
+model_size_bytes: 21261193
+model_uuid: m-01887ee2ce1a4a8b8d0e8699f57f8637
+prompts: null
+run_id: 69401554b18d4adaa8ad03d175eddf3b
+utc_time_created: '2026-12-20 06:02:21.805581'
