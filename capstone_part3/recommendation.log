@@ -1,0 +1,12 @@
+2026-12-20 15:12:21,362 INFO __main__: Command: recommend day_type=weekday weather=good length=2 earliest=7 latest=19
+2026-12-20 15:12:21,451 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 15:12:21,467 INFO __main__: Built lookup table with 96 rows
+2026-12-20 15:12:21,471 INFO __main__: Best window: 10:00-12:00 (average 4562 vehicles per hour)
+2026-12-20 15:12:54,851 INFO __main__: Command: recommend day_type=weekend weather=poor length=3 earliest=7 latest=19
+2026-12-20 15:12:54,932 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 15:12:54,948 INFO __main__: Built lookup table with 96 rows
+2026-12-20 15:12:54,951 INFO __main__: Best window: 07:00-10:00 (average 2292 vehicles per hour)
+2026-12-20 15:13:04,738 INFO __main__: Command: recommend day_type=weekday weather=good length=2 earliest=20 latest=10
+2026-12-20 15:13:04,857 INFO __main__: Loaded 48187 rows from traffic_features.csv
+2026-12-20 15:13:04,873 INFO __main__: Built lookup table with 96 rows
+2026-12-20 15:13:04,874 ERROR __main__: Invalid input: Travel hours must satisfy 0 <= earliest < latest <= 24 (got 20 and 10).
